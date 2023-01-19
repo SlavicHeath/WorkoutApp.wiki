@@ -1,0 +1,5 @@
+- Login/Signup 
+- Character selection
+- Home screen showing character 
+- Menu items allowing selection of different muscle groupings
+- Caliber of the workout 
