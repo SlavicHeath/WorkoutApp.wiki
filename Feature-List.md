@@ -3,3 +3,4 @@
 - Home screen showing character 
 - Menu items allowing selection of different muscle groupings
 - Caliber of the workout 
+- Character grows in strength as you go to the gym
