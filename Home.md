@@ -17,7 +17,7 @@
 > Discord invite link - https://discord.gg/UausMn2DYY
 
 
-**Project Description - **
+**Project Description** -
 
 > Our project encourages users by giving them a customizable character that grows and develops as they go to the gym and complete more workouts. The user can then input the workout that has been done, and watch as their pet grows in strength along with them. This can then lead to you comparing your pet to the other users using the app and allowing you to test your strength against other users in battle.
 
