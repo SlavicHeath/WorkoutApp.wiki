@@ -1,2 +1,9 @@
 
-Team Members and Role List
+Team Members and Role List - 
+
+Sawyer Kent - Project Manage
+Slavic Heath - Lead Developer
+Ryan Lehner - Developer - [rtl6728@uncw.edu](mailto:rtl6728@uncw.edu)
+Mujuni Mutabiilwa - Developer
+Email: [mfm9659@uncw.edu](mailto:mfm9659@uncw.edu)
+Ben Williams - Developer - [bcw8967@uncw.edu](mailto:bcw8967@uncw.edu)
