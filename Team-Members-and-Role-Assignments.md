@@ -2,7 +2,7 @@
 
 * Slavic Heath - Lead Developer
 
-* Ryan Lehner - Developer
+* Ryan Lehner - Developer - rtl6728@uncw.edu
 
 * Mujuni Mutabiilwa - Developer
 * Email: mfm9659@uncw.edu
