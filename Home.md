@@ -42,5 +42,5 @@
 > * Will need the user's contact information, whether a phone number or email address
 
 **Platform** - 
-This project will be a mobile application
+> This project will be a mobile application
 
