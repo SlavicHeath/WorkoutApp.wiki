@@ -35,15 +35,22 @@
 > * The user will be able to see other users' characters and the sizes that they have grown to
 > * The system will lower the character size after a period of time with no activity
 > * The system will be able to show who the most active users are
+> * The user will be able to keep track of what workouts they've done
+> * The user will be able to compete against other users' characters based on character strength
+> * The user will be able to track how many calories burned after a workout session
 
 
-**Date Required** - 
 
-> * Will need information on muscle groups and different body parts like arms, legs, etc.
-> * User's calories burned
-> * Character images
-> * User input on the type of workouts
+**Data Required** - 
+
+> * Will need information regarding calculating the intensity of a workout
+> * Will need information on muscle groups (biceps, triceps, forearms for arms, etc.)
+> * Will need the user's calories burned
+> * Will need character images
+> * WIll need user input on the type of workouts
 > * Will need the user's contact information, whether a phone number or email address
+> * Will need the user's height and weight to measure BMI
+
 
 **Platform** - 
 > This project will be a mobile application
