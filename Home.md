@@ -25,12 +25,16 @@
 
 **Feature List** - 
 
-> * Login/Signup
-> * Character selection
-> * Home screen showing character
-> * Menu items allowing selection of different muscle groupings
-> * Caliber of the workout
-> * Character grows in strength as you go to the gym
+> * The user will be able to create an account that can log in/signup
+> * The user will be able to create their own unique character 
+> * The system will open a character screen that you can use to see and edit your character
+> * The user will be able to choose workouts based on different muscle groupings
+> * The user will be able to choose the intensity of the workout that was done 
+> * The system will grow the users chosen character as they work out more
+> * The user will be able to see their character grow in size over time 
+> * The user will be able to see other users' characters and the sizes that they have grown to
+> * The system will lower the character size after a period of time with no activity
+> * The system will be able to show who the most active users are
 
 
 **Date Required** - 
