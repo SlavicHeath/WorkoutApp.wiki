@@ -43,14 +43,17 @@
 
 **Data Required** - 
 
-> * Will need information regarding calculating the intensity of a workout
-> * Will need information on muscle groups (biceps, triceps, forearms for arms, etc.)
-> * Will need the user's calories burned
-> * Will need character images
-> * WIll need user input on the type of workouts
-> * Will need the user's contact information, whether a phone number or email address
-> * Will need the user's height and weight to measure BMI
-
+> * We will need information regarding calculating the intensity of a workout
+> * We will need information on muscle groups (biceps, triceps, forearms for arms, etc.)
+> * We will need the user's calories burned
+> * We will need character images
+> * We wIll need user input on the type of workouts
+> * We will need the user's contact information, whether a phone number or email address
+> * We will need the user's height and weight to measure BMI
+> * We will need the user to have a username that is memorized and unique
+> * We will need the information of all characters to be able to show others
+> * We will need information regarding the growth of characters
+> * We will need information regarding the growth of humans
 
 **Platform** - 
 > This project will be a mobile application
