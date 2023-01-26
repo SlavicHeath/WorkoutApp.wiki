@@ -38,6 +38,7 @@
 > * The user will be able to keep track of what workouts they've done
 > * The user will be able to compete against other users' characters based on character strength
 > * The user will be able to track how many calories burned after a workout session
+> * The user will be able to keep a friends list with other users
 
 
 
