@@ -56,10 +56,10 @@
 > * We will need information regarding the growth of humans
 
 **Platform** - 
-> * This project will be a mobile application
+> This project will be a mobile application
 
 **User Roles** - 
-> * The program will only have one role and that role is user 
+> The program will only have one role and that role is the user 
 
 **Implementation Technologies** - 
 > * Flutter SDK
