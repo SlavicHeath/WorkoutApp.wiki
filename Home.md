@@ -27,7 +27,7 @@
 
 > * The user will be able to create an account that can log in/signup
 > * The user will be able to create their own unique character 
-> * The system will open a character screen that you can use to see and edit your character
+> * The user will be able to enter their height and weight to calculate BMI
 > * The user will be able to choose workouts based on different muscle groupings
 > * The user will be able to choose the intensity of the workout that was done 
 > * The system will grow the users chosen character as they work out more
