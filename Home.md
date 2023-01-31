@@ -28,14 +28,13 @@
 > * The user will be able to create an account that can log in/signup - [[ prototype | Prototypes# Login Page]]
 > * The user will be able to create their own unique character 
 > * The user will be able to enter their height and weight to calculate BMI
-> * The user will be able to choose workouts based on different muscle groupings
-> * The user will be able to choose the intensity of the workout that was done 
+> * The user will be able to choose workouts based on different muscle groupings - [[ prototype | Prototypes# Workout Page]]
+> * The user will be able to choose the intensity of the workout that was done - [[ prototype | Prototypes# Workout Page]]
 > * The system will grow the users chosen character as they work out more
 > * The user will be able to see their character grow in size over time 
-> * The user will be able to see other users' characters and the sizes that they have grown to
 > * The system will lower the character size after a period of time with no activity
-> * The user will be able to keep track of what workouts they've done
-> * The user will be able to compete against other users' characters based on character strength
+> * The user will be able to keep track of what workouts they've done - [[ prototype | Prototypes# Workout Page]]
+> * The user will be able to compete against other CPU characters based on character strength
 > * The user will be able to track how many calories burned after a workout session
 
 
