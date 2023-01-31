@@ -7,11 +7,11 @@ Feature(s):
 >* The user will be able to log-in after completing sign up 
 
 Scenario(s):
->* 1)User completes account creation, adding a username, password, and method of contact. They will then be sent to the character creation screen
+>* 1. User completes account creation, adding a username, password, and method of contact. They will then be sent to the character creation screen
 
->* 2)User enters invalid phone number or email, so is never sent the verification code. Will be prompted to recheck information, or a button to resend link incase it didn’t send.
+>* 2. User enters invalid phone number or email, so is never sent the verification code. Will be prompted to recheck information, or a button to resend link incase it didn’t send.
 
->* 3)User already has an account so they log in instead. User will then be sent to the home page
+>* 3. User already has an account so they log in instead. User will then be sent to the home page
 
 Data Required:
 >* Email Address
