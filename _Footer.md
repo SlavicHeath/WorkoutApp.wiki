@@ -8,7 +8,7 @@ Feature(s):
 
 Scenario(s):
 >* 1. User completes account creation, adding a username, password, and method of contact. They will then be sent to the character creation screen
-![](https://drive.google.com/file/d/1uKFWUSwR8DsnxSToeqhTXRevKygwwq-s/view?usp=share_link)
+
 >* 2. User forgot password. Can click forgot password button and be sent to forget password page.
 
 >* 3. User already has an account so they log in instead. User will then be sent to the home page
