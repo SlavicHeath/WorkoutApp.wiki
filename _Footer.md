@@ -1,6 +1,6 @@
 # Login Page
 
->* Team Member(s): 
+>* Team Member(s): Mujuni
 
 Feature(s): 
 >* The user will be able to sign up for an account
@@ -17,7 +17,13 @@ Data Required:
 >* Email Address
 >* Password
 
-Actions and Reactions:
+Login Page Actions:
+>* User can enter their username and password to gain access to account
+>* User can hit forget password to create new password and retrieve account
+>* User can sign up and enter their personal information (username, email address or phone number, etc.)
+>* User can create a new account at login page
+
+System Actions/Reactions:
 >* When login page loads up, system will display a text box, where user can enter email address and password. 
 >* System confirms the login and user is sent to home page
 >* System displays an error dialog if the login was unsuccessful
