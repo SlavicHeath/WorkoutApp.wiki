@@ -2,7 +2,7 @@
 
 >* Team Member(s): 
 
->* Feature(s): >* The user will be able to create an account that can log in/signup
+Feature(s): >* The user will be able to create an account that can log in/signup
 
 >* Scenario 1: User completes account creation, adding a username, password, and method of contact. They will then be sent to the character creation screen
 
