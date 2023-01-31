@@ -34,7 +34,6 @@
 > * The user will be able to see their character grow in size over time 
 > * The user will be able to see other users' characters and the sizes that they have grown to
 > * The system will lower the character size after a period of time with no activity
-> * The system will be able to show who the most active users are
 > * The user will be able to keep track of what workouts they've done
 > * The user will be able to compete against other users' characters based on character strength
 > * The user will be able to track how many calories burned after a workout session
