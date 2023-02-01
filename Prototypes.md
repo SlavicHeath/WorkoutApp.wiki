@@ -87,14 +87,43 @@ Scenario(s):
 >* 2. User selects a cosmetic and can afford it, they are prompted if they want to buy it for a certain price and if they say yes, they receive it and can apply it; fi they say no it goes back to normal screen. 
 >* 3. User selects a cosmetic and can’t afford it, they are prompted that they can’t afford it and to “get good” then returned to the cosmetic screen. 
 >* 4. User selects the back button, they go back to the home screen. 
->* 5. the user selects a customization they already own, this equips the item and is shown anywhere the character is shown. 
+>* 5. The user selects a customization they already own, this equips the item and is shown anywhere the character is shown. 
 
 Data Required: 
->* customization information, remembering what the user can use and has previously bought. 
+>* Customization information, remembering what the user can use and has previously bought. 
 >* Currency information, being able to see if the user can afford an item and how much is left after.  
 
 Customization Page Actions 
->* selecting an item the user owns can equip.
->* selecting an item the user can buy and afford. 
->* selecting an item the user cannot afford.
->* selecting the back button.
+>* Selecting an item the user owns can equip.
+>* Selecting an item the user can buy and afford. 
+>* Selecting an item the user cannot afford.
+>* Selecting the back button.
+
+
+
+# Previous Workout Page 
+>* Team Member(s): Ryan 
+
+Feature(s): 
+>* The user can look back at previous workouts to see what exercises they’ve done, on what days. 
+>* The user can see workouts based on certain muscle groups. 
+
+Scenario(s): 
+>* 1. The user chooses a previous workout where they will see all the information they previously inputted including exercise, weight, reps, time, intensity based on exercise. 
+>* 2. User selects a muscle group, this shows the workouts they have inputted for the muscle group. 
+>* 3. User selects a blank area which does nothing and nothing changes until something else is selected. 
+>* 4. User selects the back button, they go back to the workout screen. 
+
+Data Required: 
+>* Previous information the user inputted, exercises with it’s own information. 
+>* Information about the workouts the user inputted like muscle groups.  
+
+Customization Page Actions 
+>* Selecting a previous workout. 
+>* Selecting a muscle group. 
+>* Selecting the back button. 
+
+
+
+[Flowchart.pdf](https://github.com/UNCW-CSC-450/csc450-sp23-project-team-9/files/10562367/Flowchart.pdf)
+<img width="1004" alt="Screen Shot 2023-01-31 at 2 50 08 PM" src="https://user-images.githubusercontent.com/122915349/216180390-aa29aad3-ca2f-47fe-990f-049552c24a8a.png">
