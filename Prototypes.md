@@ -73,3 +73,28 @@ Data Required:
 >* Currency information, so if they win we can add more for more/new customization.  
 
 
+
+# Character Customization Screen 
+>* Team Member(s): Ryan 
+
+Feature(s): 
+>* The user will be able to create their own unique character. 
+>* The character can be further customized using currency won from battles. 
+
+Scenario(s): 
+
+>* 1. The user chooses a new character to play as and it is set as their character with any customizations from the previous character still attached. 
+>* 2. User selects a cosmetic and can afford it, they are prompted if they want to buy it for a certain price and if they say yes, they receive it and can apply it; fi they say no it goes back to normal screen. 
+>* 3. User selects a cosmetic and can’t afford it, they are prompted that they can’t afford it and to “get good” then returned to the cosmetic screen. 
+>* 4. User selects the back button, they go back to the home screen. 
+>* 5. the user selects a customization they already own, this equips the item and is shown anywhere the character is shown. 
+
+Data Required: 
+>* customization information, remembering what the user can use and has previously bought. 
+>* Currency information, being able to see if the user can afford an item and how much is left after.  
+
+Customization Page Actions 
+>* selecting an item the user owns can equip.
+>* selecting an item the user can buy and afford. 
+>* selecting an item the user cannot afford.
+>* selecting the back button.
