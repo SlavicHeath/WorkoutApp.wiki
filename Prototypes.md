@@ -40,6 +40,7 @@ System Actions/Reactions:
 Feature(s): 
 >* the user will be able to see your character as it grows in size 
 >* the user will be able to see the character they created 
+>* the user will be able to see how much their character has grown
 
 Scenario(s): 
 >* 1. User selects the workout button, this opens the workout page. 
@@ -50,10 +51,11 @@ Scenario(s):
 >* 6. User selects area not indicated to go anywhere, stays on home page until another area is selected. 
 
 Data Required: 
->* Login for user, given on the login page. 
+>* Login for the user, given on the login page.
+>* Information on the character that they are using and its size 
 
 Drawer Actions: 
->* Allows the user to be look at settings, allows them to logout, allows them to look at their profile, and more things we want to add as we figure it out.
+>* Allows the user to look at settings, allows them to log out, allows them to look at their profile, and more things we want to add as we figure it out.
 
 
 
@@ -62,6 +64,7 @@ Drawer Actions:
 
 Feature(s): 
 >* The user will be able to compete against CPU characters 
+>* The user will be able to see if he has won or lost 
 
 Scenario(s): 
 >* 1. The user chooses an opponent to fight, this tracks the users data and calculates if they would win against the AI. 
@@ -70,7 +73,8 @@ Scenario(s):
 
 Data Required: 
 >* Workout information, allows calculations to find out how strong the character gets. 
->* Currency information, so if they win we can add more for more/new customization.  
+>* Currency information, so if they win we can add more for more/new customization. 
+>* Information on the different CPU characters or opponents they would face 
 
 
 
