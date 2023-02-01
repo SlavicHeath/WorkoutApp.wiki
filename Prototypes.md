@@ -56,3 +56,20 @@ Drawer Actions:
 >* Allows the user to be look at settings, allows them to logout, allows them to look at their profile, and more things we want to add as we figure it out.
 
 
+
+# Battle Page 
+>* Team Member(s): Ryan 
+
+Feature(s): 
+>* The user will be able to compete against CPU characters 
+
+Scenario(s): 
+>* 1. The user chooses an opponent to fight, this tracks the users data and calculates if they would win against the AI. 
+>* 2. User selects an area without a button, this does nothing and they can continue to look for a battle. 
+>* 3. The user does nothing, they stay on that screen until they choose to do something. 
+
+Data Required: 
+>* Workout information, allows calculations to find out how strong the character gets. 
+>* Currency information, so if they win we can add more for more/new customization.  
+
+
