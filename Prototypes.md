@@ -115,7 +115,7 @@ Scenario(s):
 >* 4. User selects the back button, they go back to the workout screen. 
 
 Data Required: 
->* Previous information the user inputted, exercises with it’s own information. 
+>* Previous information the user inputted, exercises with its own information. 
 >* Information about the workouts the user inputted like muscle groups.  
 
 Customization Page Actions 
@@ -125,5 +125,8 @@ Customization Page Actions
 
 
 
+# Flow Diagram
+Team member(s): Slavic + rest
 [Flowchart.pdf](https://github.com/UNCW-CSC-450/csc450-sp23-project-team-9/files/10562367/Flowchart.pdf)
+Team member(s): Sawyer
 <img width="1004" alt="Screen Shot 2023-01-31 at 2 50 08 PM" src="https://user-images.githubusercontent.com/122915349/216180390-aa29aad3-ca2f-47fe-990f-049552c24a8a.png">
