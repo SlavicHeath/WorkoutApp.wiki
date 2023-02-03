@@ -25,7 +25,7 @@
 
 **Feature List** - 
 
-> * The user will be able to create an account that can log in/signup - [[ prototype | Prototypes# Login Page]]
+> * The user will be able to create an account that can log in/signup - [[ Login Page| Prototypes# Login Page]]
 > * The user will be able to create their own unique character 
 > * The user will be able to enter their height and weight to calculate BMI
 > * The user will be able to choose workouts based on different muscle groupings - [[ prototype | Prototypes# Workout Page]]
