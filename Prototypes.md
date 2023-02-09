@@ -35,8 +35,7 @@ System Actions/Reactions:
 >* Team Member(s): Mujuni
 
 Feature(s):
->* The user will be able to choose workouts based on different muscle groupings
->* The user will be able to choose the intensity of the workout that was done 
+>* The user will be able to choose workouts based on different muscle groupings via dropdown list 
 >* The user will be able to keep track of what workouts they've done
 >* The user will be able to input the weight, number of sets and reps 
 
