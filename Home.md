@@ -29,13 +29,13 @@
 > * The user will be able to create their own unique character - [[ Character Customization Screen| Prototypes# Character Customization Screen]]
 > * The user will be able to enter their height and weight to calculate BMI - [[ Character Customization Screen| Prototypes# Character Customization Screen]]
 > * The user will be able to choose workouts based on different muscle groupings - [[ Workout Page| Prototypes# Workout Page]]
-> * The user will be able to choose the intensity of the workout that was done - [[ Workout Page| Prototypes# Workout Page]]
+> * The user will be able to add information regarding reps, sets and weight of the workout that was done - [[ Workout Page| Prototypes# Workout Page]]
 > * The system will grow the users chosen character as they work out more - [[ Character Customization Screen | Prototypes# Character Customization Screen]]
 > * The user will be able to see their character grow in size over time - [[ Home Page| Prototypes# Home Page]]
 > * The system will lower the character size after a period of time with no activity - [[ Home Page| Prototypes# Home Page]]
 > * The user will be able to keep track of what workouts they've done - [[ Workout Page | Prototypes# Workout Page]]
 > * The user will be able to compete against other CPU characters based on character strength - [[ Battle Page | Prototypes# Battle Page]]
-> * The user will be able to track how many calories are burned after a workout session - [[ Home Page| Prototypes# Home Page]]
+
 
 
 
