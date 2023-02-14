@@ -1,4 +1,4 @@
-# Installer
+# Installer for Windows
 
 ## Flutter SDK - open-source UI software development application for app development
 
@@ -41,6 +41,30 @@ https://docs.flutter.dev/get-started/test-drive?tab=vscode
 2. Follo flutter VS Code Integration from flutter link.
 3. Create a folder in your %HOME% directory
 4. Test your System by following the link and following flutter Test Drive instructions.
+
+## Google Firebase Tools set Up - Database 
+
+https://console.firebase.google.com/u/0/
+
+https://github.com/coreybutler/nvm-windows/releases
+
+https://firebase.google.com/docs/flutter/setup?platform=android
+
+### Steps for Configuration
+1. Create a Google Firebase Account
+2. Download Node.js from GitHub link nvm-setup.exe file. Install using the default settings.
+3. Open a Command Prompt/Powershell/Terminal and run nvm install lts to download.
+4. type nvm use xx.yy.zz
+5. Run the commend "npm install -g firebase-tools"
+6. In the Command Prompt run firebase login. Log in with your Google Firebase credentials
+7. In the Terminal/Command Prompt, run the command "dart pub global activate flutterfire_cli".
+8. Edit your Path:
+   - Hit the Windows key and type ‘environment’. Select the “Edit the system environment” option.
+   - Click the “Environment Variables” button at the bottom.
+   - Select the ‘Path’ variable and click Edit.
+   - Click the ‘New’ button and then the ‘Browse’ button.
+   - In the Browse for folder, go to This PC/Windows (C:)/*YourLogin* (e.g., laymanl)/AppData/Local/Pub/cache/bin. Hit “Ok” to close out these screens.
+9. Restart VS Code.
 
 
 
