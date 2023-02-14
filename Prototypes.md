@@ -167,5 +167,4 @@ Team member(s): Slavic + rest
 Team member(s): Sawyer
 
 <img width="1004" alt="Screen Shot 2023-01-31 at 2 50 08 PM" src="https://user-images.githubusercontent.com/122915349/216180390-aa29aad3-ca2f-47fe-990f-049552c24a8a.png">
-![Prototype Diagrams](https://user-images.githubusercontent.com/122830570/218823880-baaae7d7-2b05-4d2d-aaa9-68509d3402e3.jpg)
 
