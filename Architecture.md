@@ -66,10 +66,9 @@ https://firebase.google.com/docs/flutter/setup?platform=android
    - In the Browse for folder, go to This PC/Windows (C:)/*YourLogin* (e.g., laymanl)/AppData/Local/Pub/cache/bin. Hit “Ok” to close out these screens.
 9. Restart VS Code.
 
+# Domain Model
 
-
-
-
+![image (15)](https://user-images.githubusercontent.com/122915349/219070924-241c8766-26ab-47cf-b807-b9830e7bd7da.png)
 
 
 
