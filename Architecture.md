@@ -71,6 +71,9 @@ https://firebase.google.com/docs/flutter/setup?platform=android
 ![image (15)](https://user-images.githubusercontent.com/122915349/219070924-241c8766-26ab-47cf-b807-b9830e7bd7da.png)
 
 
+# Component Diagram
+
+![component diagram](https://user-images.githubusercontent.com/122915349/219249443-4cf90c4f-508a-4338-af41-5f575ea4eb9e.jpg)
 
 
 
