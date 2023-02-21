@@ -68,7 +68,8 @@ https://firebase.google.com/docs/flutter/setup?platform=android
 
 # Domain Model
 
-![image (15)](https://user-images.githubusercontent.com/122915349/219070924-241c8766-26ab-47cf-b807-b9830e7bd7da.png)
+![image (18)](https://user-images.githubusercontent.com/122915349/220435764-07e688e0-7c95-4d8e-91ce-cdacccb03212.png)
+
 
 
 # Component Diagram
