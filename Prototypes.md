@@ -46,7 +46,7 @@ Scenario(s):
 
 Data required:
 >* information on each muscle group (arms, legs, chest, etc.)
->* user calories burned based on rep and set range of workouts
+
 
 
 Workout Page Actions:
