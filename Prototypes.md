@@ -58,7 +58,7 @@ Workout Page Actions:
 
 System Actions/Reactions:
 >* System displays multiple text boxes with each muscle group in them
->* After muscle group is selected, the system produces a text field where users enter exercise information (weight, reps, sets)
+>* After muscle is selected from muscle group, the system produces a text field where users enter exercise information (weight, reps, sets)
 >* System displays text box with error if user fails to enter anything in exercise text field
 >* System returns to home page if user hits the previous button
 
