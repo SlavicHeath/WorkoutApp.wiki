@@ -16,5 +16,4 @@
 >* We could improve the neatness and readability of what each of us is doing independently.  We struggle with working with other groupmates > work that they are doing and having easily readable code with comments would make things much better.  We also feel that we could learn more about the firebase database as we have it working, but the intricacies of using the database that is new we still need to focus on learning. 
 
 >3) What will we commit to improving in the next sprint
->* We need to commit to improving our communication when we encounter problems.  Multiple group members encountered issues and could have asked for help, yet they chose not to and were struggling with meeting their requirements for the milestone.  If we focus on helping each   
-other when we struggle we will flourish, however, if we don't communicate when we need, then we are going to fail. 
+>* We need to commit to improving our communication when we encounter problems.  Multiple group members encountered issues and could have asked for help, yet they chose not to and were struggling with meeting their requirements for the milestone.  If we focus on helping each other when we struggle we will flourish, however, if we don't communicate when we need, then we are going to fail. 
