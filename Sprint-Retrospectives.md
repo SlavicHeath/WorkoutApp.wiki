@@ -10,8 +10,10 @@
 
 **Sprint 2 Retrospective**
 >1) What went well in the sprint?
->*As a group we are all feeling very strong in our flutter mastery.  We have continued to improve and feel that we can now code much better >with us focusing more on what we are doing and less on learning how to do it anymore.  We had great strength in being able to implement our >database and all of us were able to communicate with the database flawlessly which was a great boost!
+>* As a group we are all feeling very strong in our flutter mastery.  We have continued to improve and feel that we can now code much better > with us focusing more on what we are doing and less on learning how to do it anymore.  We had great strength in being able to implement   > our database and all of us were able to communicate with the database flawlessly which was a great boost!
+
 >2) What could be improved 
->*We could improve the neatness and readability of what each of us is doing independently.  We struggle with working with other groupmates >work that they are doing and having easily readable code with comments would make things much better.  We also feel that we >could learn more about the firebase database as we have it working, but the intricacies of using the database that is new we still need to >focus on learning. 
+>* We could improve the neatness and readability of what each of us is doing independently.  We struggle with working with other groupmates > work that they are doing and having easily readable code with comments would make things much better.  We also feel that we could learn   > more about the firebase database as we have it working, but the intricacies of using the database that is new we still need to focus on   > learning. 
+
 >3) What will we commit to improving in the next sprint
->* We need to commit to improving our communication when we encounter problems.  Multiple group members encountered issues and could have >asked for help, yet they chose not too and were struggling with meeting their requirements for the milestone.  If we focus on helping each >other when we struggle we will flourish, however, if we don't communicate when we need, then we are going to fail. 
+>* We need to commit to improving our communication when we encounter problems.  Multiple group members encountered issues and could have   > asked for help, yet they chose not to and were struggling with meeting their requirements for the milestone.  If we focus on helping each   > other when we struggle we will flourish, however, if we don't communicate when we need, then we are going to fail. 
