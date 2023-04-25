@@ -24,4 +24,10 @@
 >2) What could be improved 
 >* We could definitely communicate more about more issues but we really need to clean our code up.  Many files have useless code written in them and many comments are missing making collaborating on the same files much more difficult to do.  We need to make it easier to collaborate across branches. 
 >3) What will we commit to improving in the next sprint
->* We will commit to ensuring our code is easily collaborative across branches and among our members.  We need to clean each of our individual files up and ensure that we ar all working on the same version of the master file. 
+>* We will commit to ensuring our code is easily collaborative across branches and among our members.  We need to clean each of our individual files up and ensure that we are all working on the same version of the master file. 
+
+**Sprint 4 Retrospective**
+>1) What went well in the sprint
+>* The team collaboration and overall work that the team tackled and accomplished in this sprint was the best so far.  We individually tackled different bugs and features that needed to be implemented and as a team, we completed all of them.  We have minor bugs left and some cosmetic issues but otherwise, our project is feature complete.  The team was very good about communicating the individual things that we were doing and we worked well together.  
+>2) We could improve the procrastination that we have when we merge.  We wait to merge until very late in the sprint which can cause us to panic when we have some merge issues.  We also could prune dead code and branches much more efficiently.  Currently, we leave the code that we were using but no longer use in the main data, we could clean that up and make our code more readable.  We could also improve the readability of our code, using another developer's branch can cause some confusion as there are generally not a lot of comments.
+>3) Next sprint we will commit to continuous improvement on our communication and teamwork, but we will also increase the amount of cleanliness we are going to focus on in our code. We need to clean the code that we have and we need to clean the overall app up but otherwise our features are complete and we just need to ensure we complete the testing and our app is ready for deployment. 
